@@ -22,10 +22,6 @@ Be specific. Which files or functions, and which you rewrote or rejected.
 
 ## What I would do next
 
-## Outreach
-
-Who you messaged, what you asked, and what they replied. If nobody replied, list your attempts and what you learned from them.
-
 ## Reply to the hour-24 email
 
 Paste your reply, or summarise it. Which piece and which part of the contract would change?

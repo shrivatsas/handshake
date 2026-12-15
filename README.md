@@ -51,17 +51,13 @@ All data is synthetic. Treat the documents the way you would treat real client d
 - **About hour 24**, we email a change request from the client. Reply with your questions or stated assumptions, and say which piece and which part of the contract would change. You do not have to build it before the call, but we will ask you to build it live on the call. We notice whether you reply without being chased.
 - Clarifying questions about this brief are welcome by email at any time.
 
-## One outreach step
-
-Message one working practitioner (analyst, associate or fund operations professional at a private-markets firm) and ask what they check first when a capital account statement arrives. Put their reply, or a log of your attempts, in your write-up.
-
 ## What to hand in
 
 Reply to the email that sent you this link with:
 
 1. A repository link (or links) with both pieces and the contract.
 2. A **3-minute screen recording** explaining the build to a non-engineer.
-3. A **one-page write-up** (a template is in [`SUBMISSION.md`](SUBMISSION.md)): what broke, what you would do next, which parts the AI wrote, how you checked the output, what broke at the boundary between the pieces, and the outreach result.
+3. A **one-page write-up** (a template is in [`SUBMISSION.md`](SUBMISSION.md)): what broke, what you would do next, which parts the AI wrote, how you checked the output, and what broke at the boundary between the pieces.
 
 ## Not asked for
 
@@ -69,11 +65,11 @@ Visual polish, sign-in, deployment. Deployment is a bonus.
 
 ## What happens next
 
-A 90-minute call with both co-founders. Expect to demo your work to someone playing the client, defend a few decisions in your code, change your own code live, and talk about what you want from the next two years.
+A 90-minute call with both co-founders. Expect to demo your work to someone playing the client, defend a few decisions in your code, and change your own code live.
 
 ## What we look at
 
-Correctness on the documents, how well the two pieces agree on a contract and keep to it, whether every value links back to its source, how you handle the change request, the evidence that you checked your own output, how clearly you explain it to a non-engineer, and the outreach attempt.
+Correctness on the documents, how well the two pieces agree on a contract and keep to it, whether every value links back to its source, how you handle the change request, the evidence that you checked your own output, and how clearly you explain it to a non-engineer.
 
 ## Licence
 
