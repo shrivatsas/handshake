@@ -67,10 +67,6 @@ Reply to the email that sent you this link with:
 
 Visual polish, sign-in, deployment. Deployment is a bonus.
 
-## API costs
-
-We reimburse model API spend up to INR 2,000. Send a usage screenshot with your submission.
-
 ## What happens next
 
 A 90-minute call with both co-founders. Expect to demo your work to someone playing the client, defend a few decisions in your code, change your own code live, and talk about what you want from the next two years.
